@@ -12,6 +12,9 @@ repositories {
 ### Adding the Dependency
 
 You can add the dependency simply by adding the following to your dependencies section:
+
+![Release](https://jitpack.io/v/MineSprawl/ParkourPlus.svg)
+
 ```kt
 dependencies {
     compileOnly 'net.minesprawl:ParkourPlus:v1.0.1'
