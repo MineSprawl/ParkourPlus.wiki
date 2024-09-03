@@ -14,6 +14,6 @@ repositories {
 You can add the dependency simply by adding the following to your dependencies section:
 ```kt
 dependencies {
-    compileOnly 'com.github.MineSprawl:ParkourPlus:v1.0.1'
+    compileOnly 'net.minesprawl:ParkourPlus:v1.0.1'
 }
 ```
